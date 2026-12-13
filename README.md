@@ -13,8 +13,8 @@
 ### 安裝步驟
 1. 下載本專案程式碼並進入專案目錄：
    ```bash
-   git clone <https://github.com/tori-az/AICUP-2026-Player-Identification.git>
-   cd <AICUP-2026-Player-Identification>
+   git clone https://github.com/tori-az/AICUP-2026-Player-Identification.git
+   cd AICUP-2026-Player-Identification
    ```
 2. 安裝相依套件（建議依據系統 CUDA 版本安裝對應之 PyTorch）：
    ```bash
